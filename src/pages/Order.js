@@ -64,7 +64,8 @@ function Order() {
       return alert("Please fill in your details.");
 
     try {
-      const res = await axios.post("http://localhost:5000/api/order", {
+      const res = await axios.post("https://cafemenu-backend-v5m1.onrender.com/api/order"
+, {
         items: cart,
         customer,
         paymentMethod,

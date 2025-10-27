@@ -123,7 +123,7 @@ function Menu() {
   // ✅ Fetch menu from backend
   useEffect(() => {
     axios
-      .get("http://localhost:5000/api/menu")
+      .get("https://cafemenu-backend-v5m1.onrender.com/api/menu")
       .then((res) => setMenuItems(res.data))
       .catch((err) => console.log("Error fetching menu:", err));
   }, []);
@@ -213,7 +213,7 @@ function Menu() {
                   <CardMedia
                     component="img"
                     height="180"
-                    image={`http://localhost:5000${item.img}`}
+image={`https://cafemenu-backend-v5m1.onrender.com${item.img}`}
                     alt={item.name}
                     onError={(e) => (e.target.src = "/loading.gif")}
                   />
